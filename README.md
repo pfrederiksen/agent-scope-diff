@@ -276,7 +276,7 @@ python3 -m pip install -e ".[dev]"
 python3 -m unittest discover -s tests -t .
 ```
 
-CI (`.github/workflows/ci.yml`) runs the same unittest discovery on Python 3.9–3.12 and a CLI smoke test against `fixtures/`. Optional `[dev]` also installs `pytest`; the project’s `pyproject.toml` sets `testpaths = ["tests"]` if you prefer pytest locally.
+CI (`.github/workflows/ci.yml`) runs the same unittest discovery on Python 3.10–3.13 and a CLI smoke test against `fixtures/`. Optional `[dev]` also installs `pytest`; the project’s `pyproject.toml` sets `testpaths = ["tests"]` if you prefer pytest locally.
 
 There is no separate lint workflow in this repository; keep changes focused and covered by tests. See [CONTRIBUTING.md](CONTRIBUTING.md) for guidelines and [SECURITY.md](SECURITY.md) for vulnerability reporting.
 
