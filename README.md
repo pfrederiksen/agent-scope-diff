@@ -1,3 +1,5 @@
+![agent-scope-diff](docs/images/header.png)
+
 # agent-scope-diff
 
 `agent-scope-diff` is a shell-first CLI for comparing agent manifests, MCP configs, tool-permission snapshots, and related JSON/YAML files.
