@@ -39,7 +39,7 @@ brew tap pfrederiksen/tap
 brew install agent-scope-diff
 ```
 
-For development (adds PyYAML and pytest):
+For development (adds PyYAML, plus pytest on Python 3.10 and newer):
 
 ```bash
 python3 -m pip install -e ".[dev]"
@@ -276,7 +276,7 @@ python3 -m pip install -e ".[dev]"
 python3 -m unittest discover -s tests -t .
 ```
 
-CI (`.github/workflows/ci.yml`) runs the same unittest discovery on Python 3.10–3.13 and a CLI smoke test against `fixtures/`. Optional `[dev]` also installs `pytest`; the project’s `pyproject.toml` sets `testpaths = ["tests"]` if you prefer pytest locally.
+CI (`.github/workflows/ci.yml`) runs the same unittest discovery on Python 3.10–3.13 and a CLI smoke test against `fixtures/`. Optional `[dev]` also installs `pytest` 9.0.3 or newer on Python 3.10 and newer; on Python 3.9 the extra installs only PyYAML, because pytest 9 requires Python 3.10+. The project’s `pyproject.toml` sets `testpaths = ["tests"]` if you prefer pytest locally.
 
 There is no separate lint workflow in this repository; keep changes focused and covered by tests. See [CONTRIBUTING.md](CONTRIBUTING.md) for guidelines and [SECURITY.md](SECURITY.md) for vulnerability reporting.
 
